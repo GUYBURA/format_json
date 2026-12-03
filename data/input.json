@@ -1,0 +1,171 @@
+{
+    "students": [
+        {
+            "user_id": 1,
+            "first_name": "Dorree",
+            "last_name": "Stanlick",
+            "gender_id": "a2",
+            "adore_car": "c4",
+            "car_brand": [
+                "c1",
+                "c4"
+            ],
+            "color": [
+                "IndianRed",
+                "LightCoral"
+            ]
+        },
+        {
+            "user_id": 2,
+            "first_name": "Gert",
+            "last_name": "Fake",
+            "gender_id": "a1",
+            "adore_car": "c1",
+            "car_brand": [
+                "c1",
+                "c2"
+            ],
+            "color": [
+                "DarkSalmon",
+                "LightSalmon"
+            ]
+        },
+        {
+            "user_id": 3,
+            "first_name": "Rene",
+            "last_name": "Dust",
+            "gender_id": "a2",
+            "adore_car": "c5",
+            "car_brand": [
+                "c3",
+                "c5"
+            ],
+            "color": [
+                "Salmon",
+                "LightCoral"
+            ]
+        },
+        {
+            "user_id": 4,
+            "first_name": "Clo",
+            "last_name": "Cordes",
+            "gender_id": "a1",
+            "adore_car": "c4",
+            "car_brand": [
+                "c2",
+                "c4",
+                "c5"
+            ],
+            "color": [
+                "DarkSalmon"
+            ]
+        },
+        {
+            "user_id": 5,
+            "first_name": "Emlynne",
+            "last_name": "Kettley",
+            "gender_id": "a2",
+            "adore_car": "c1",
+            "car_brand": [
+                "c1"
+            ],
+            "color": [
+                "IndianRed",
+                "LightSalmon",
+                "LightCoral",
+                "Salmon"
+            ]
+        }
+    ],
+    "gender": [
+        {
+            "gender_id": "a1",
+            "label": "male"
+        },
+        {
+            "gender_id": "a2",
+            "label": "female"
+        }
+    ],
+    "cars": [
+        {
+            "car_id": "c1",
+            "car_brand": "Subaru",
+            "car_make": "Japan"
+        },
+        {
+            "car_id": "c2",
+            "car_brand": "Dodge",
+            "car_make": "United States"
+        },
+        {
+            "car_id": "c3",
+            "car_brand": "Volkswagen",
+            "car_make": "Germany"
+        },
+        {
+            "car_id": "c4",
+            "car_brand": "Hyundai",
+            "car_make": "Korea"
+        },
+        {
+            "car_id": "c5",
+            "car_brand": "Toyota",
+            "car_make": "Japan"
+        }
+    ],
+    "rgbCode": [
+        {
+            "hex": "#CD5C5C",
+            "label": "IndianRed",
+            "rgb": "205, 92, 92"
+        },
+        {
+            "hex": "#F08080",
+            "label": "LightCoral",
+            "rgb": "240, 128, 128"
+        },
+        {
+            "hex": "#FA8072",
+            "label": "Salmon",
+            "rgb": "250, 128, 114"
+        },
+        {
+            "hex": "#E9967A",
+            "label": "DarkSalmon",
+            "rgb": "233, 150, 122"
+        },
+        {
+            "hex": "#FFA07A",
+            "label": "LightSalmon",
+            "rgb": "255, 160, 122"
+        }
+    ],
+    "countries": [
+        {
+            "label": "Czech Republic",
+            "user_ids": [
+                {
+                    "userId": "1"
+                },
+                {
+                    "userId": "3"
+                },
+                {
+                    "userId": "5"
+                }
+            ]
+        },
+        {
+            "label": "Colombia",
+            "user_ids": [
+                {
+                    "userId": "2"
+                },
+                {
+                    "userId": "4"
+                }
+            ]
+        }
+    ]
+}

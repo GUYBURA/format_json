@@ -1,0 +1,29 @@
+[
+    {
+        "user_id": 1,
+        "first_name": "Dorree",
+        "last_name": "Stanlick",
+        "gender": "female",
+        "adore_car": {
+            "car_brand": "Hyundai",
+            "brand_from": "Korea"
+        },
+        "car_brand": [
+            "Subaru",
+            "Hyundai"
+        ],
+        "countries": "Czech Republic",
+        "colors": [
+            {
+                "hex": "#CD5C5C",
+                "label": "IndianRed",
+                "rgb": "205, 92, 92"
+            },
+            {
+                "hex": "#F08080",
+                "label": "LightCoral",
+                "rgb": "240, 128, 128"
+            }
+        ]
+    }
+]
